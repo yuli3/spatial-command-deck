@@ -1,0 +1,170 @@
+{
+  "studioName": "OIYO 1-Person AI Studio",
+  "updatedAtKst": "2026-12-12 09:04 KST",
+  "dailyRevenueGoal": "$10/day + 5 Contest Wins/yr",
+  "currentRunRate": "7 AI Agents · 1 Earning / 11 Preparing · 2 Packs Preflight",
+  "agents": [
+    {
+      "id": "claude",
+      "name": "Claude",
+      "tier": "paid",
+      "state": "waiting",
+      "currentTask": "Core PR architecture & review",
+      "lastReceipt": "PR #304 merged"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "tier": "paid",
+      "state": "idle",
+      "currentTask": "Owner-triggered heavy code sprints",
+      "lastReceipt": "4 site PRs merged"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "tier": "paid",
+      "state": "working",
+      "currentTask": "PICO 2027 Spatial Deck & Kaggle LLM",
+      "lastReceipt": "PR #309 merged"
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "tier": "local",
+      "state": "working",
+      "currentTask": "24h Mac mini cron · News & Scout",
+      "lastReceipt": "Live daemon active"
+    },
+    {
+      "id": "open-worker",
+      "name": "Open Worker",
+      "tier": "free",
+      "state": "idle",
+      "currentTask": "Local draft & sheet triage",
+      "lastReceipt": "Ready on Mac mini"
+    },
+    {
+      "id": "muse",
+      "name": "Meta Muse",
+      "tier": "free",
+      "state": "working",
+      "currentTask": "Gmail reply drafting (Read+Draft)",
+      "lastReceipt": "Inbox synced"
+    },
+    {
+      "id": "pickle",
+      "name": "Pickle",
+      "tier": "free",
+      "state": "waiting",
+      "currentTask": "08:40 daily mail classification",
+      "lastReceipt": "Scheduled 08:40 KST"
+    }
+  ],
+  "workflowNodes": [
+    {
+      "id": "n1",
+      "title": "Contest & Trend Scout",
+      "module": "Scout",
+      "ownerAgent": "Hermes",
+      "status": "done",
+      "summary": "Scans Devpost, Kaggle, Wevity twice weekly; filtered PICO 2027 ($51K) & Kaggle Name That LLM ($50K).",
+      "localOffset": {
+        "x": -0.42,
+        "y": 0.22,
+        "z": 0.08
+      }
+    },
+    {
+      "id": "n2",
+      "title": "Spatial App Build",
+      "module": "Build",
+      "ownerAgent": "Gemini",
+      "status": "active",
+      "summary": "Unity 6 + PICO SpatialAdapter 3-panel command deck with WorldSpace UI and live OIYO snapshot bridge.",
+      "localOffset": {
+        "x": -0.14,
+        "y": 0.34,
+        "z": -0.04
+      }
+    },
+    {
+      "id": "n3",
+      "title": "Sticker & Content Packs",
+      "module": "Build",
+      "ownerAgent": "Gemini",
+      "status": "done",
+      "summary": "2 sticker sets (Pause Switch & Boot Duck) packaged & verified for LINE and OGQ preflight.",
+      "localOffset": {
+        "x": 0.18,
+        "y": 0.34,
+        "z": -0.04
+      }
+    },
+    {
+      "id": "n4",
+      "title": "Automated CI & Verifier",
+      "module": "Observe",
+      "ownerAgent": "Claude",
+      "status": "done",
+      "summary": "Runs ops-dashboard --check, unit tests, and independent PR verification across OIYO repositories.",
+      "localOffset": {
+        "x": 0.42,
+        "y": 0.16,
+        "z": 0.08
+      }
+    },
+    {
+      "id": "n5",
+      "title": "5 Hard Approval Gates",
+      "module": "Distribute",
+      "ownerAgent": "Owner",
+      "status": "review",
+      "summary": "Human-on-the-loop gate for Payment, Deletion, Legal/Policy, External Publish, and Threshold changes.",
+      "localOffset": {
+        "x": 0.22,
+        "y": -0.18,
+        "z": 0.1
+      }
+    },
+    {
+      "id": "n6",
+      "title": "Revenue & Funnel Loop",
+      "module": "Observe",
+      "ownerAgent": "Hermes",
+      "status": "active",
+      "summary": "Tracking 1 earning stream (최근 28일 $5.49) + 11 preparing streams.",
+      "localOffset": {
+        "x": -0.22,
+        "y": -0.18,
+        "z": 0.1
+      }
+    }
+  ],
+  "approvalGates": [
+    {
+      "id": "g1",
+      "gateType": "Publish",
+      "title": "Submit Pause Switch & Boot Duck (LINE/OGQ)",
+      "requestedBy": "Gemini",
+      "riskNote": "4 verified ZIPs ready — requires AI disclosure toggle on store.",
+      "decision": "pending"
+    },
+    {
+      "id": "g2",
+      "gateType": "Policy",
+      "title": "Accept Kaggle 'Name That LLM' Rules (< 2027-01-06)",
+      "requestedBy": "Gemini",
+      "riskNote": "Stage 1-3 notebooks ready; account holder must click Accept Rules.",
+      "decision": "pending"
+    },
+    {
+      "id": "g3",
+      "gateType": "Payment",
+      "title": "Apify Actor Monetization Payout Setup",
+      "requestedBy": "Claude",
+      "riskNote": "Financial payout configuration — strictly owner-only gate.",
+      "decision": "pending"
+    }
+  ]
+}

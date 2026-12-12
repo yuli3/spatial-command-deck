@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 686286754, guid: a2005d26a7dfb4db3952cf9ed3794675, type: 3}
+  m_Name: SpatialAdapterResourceData
+  m_EditorClassIdentifier: ByteDance.PICO.SpatialAdapter.Runtime.dll::ByteDance.PICO.SpatialAdapter.SpatialAdapterResourceData
+  SpatialEngineBundlePath: 
+  PrefabLookUps: []
+  TextureLookUps: []
+  MaterialLookUps:
+  - resource: {fileID: 2100000, guid: 422e3567cb9984490bb21e4726795abd, type: 2}
+    path: SpatialAdapterExport/Assets/Materials/Mat_AccentBlue.mat.glb
+  - resource: {fileID: 2100000, guid: 1806b90f28c8748b88ab7d8c0ff704ab, type: 2}
+    path: SpatialAdapterExport/Assets/Materials/Mat_FrameZinc.mat.glb
+  - resource: {fileID: 2100000, guid: de8a5f37fc0654318b7bf5bc4fbd0a56, type: 2}
+    path: SpatialAdapterExport/Assets/Materials/Mat_AccentGreen.mat.glb
+  - resource: {fileID: 2100000, guid: af2b55e5a4e3e48448433ada67d5b2c7, type: 2}
+    path: SpatialAdapterExport/Assets/Materials/Mat_AccentAmber.mat.glb
+  - resource: {fileID: 2100000, guid: c15200e9235034c4c89eb5bfd991276f, type: 2}
+    path: SpatialAdapterExport/Assets/Materials/Mat_LoopConnector.mat.glb
+  - resource: {fileID: 2100000, guid: 8a5a468fe405240ec9a6206d44ebaf25, type: 2}
+    path: SpatialAdapterExport/Assets/Materials/Mat_SlabDark.mat.glb
+  ShaderGraphLookUps: []
+  ShaderGraphResourcePaths: []
+  DefaultSpatialCameraConfiguration: {fileID: 11400000, guid: 3f0f12161122646a8bbc81d469b0eaeb, type: 2}
