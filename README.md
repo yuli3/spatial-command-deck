@@ -1,6 +1,11 @@
 # Spatial Command Deck — 1-Person Multi-AI Studio OS (PICO Space Program 2027)
 
-An ergonomic 3-panel **PICO OS 6 Spatial Computing** command center built with **Unity 6**, **PICO SpatialAdapter**, and **`@picoxr/pico-cli`**, enabling a solo founder to supervise 7 AI coding/ops agents, inspect live 3D workflow loops, and resolve 5 Hard Human Approval Gates in spatial view.
+An ergonomic 3-panel **PICO OS 6 Spatial Computing** command center built with **Unity 6**, **PICO SpatialAdapter**, and **`@picoxr/pico-cli`** by **Seun Cho (OIYO)**, enabling a solo founder to supervise 7 AI coding/ops agents, inspect live 3D workflow loops, and resolve 5 Hard Human Approval Gates in spatial view.
+
+## Live Demo & Downloads
+- **Demo Video (YouTube)**: https://youtu.be/DMFOd94_M5k
+- **Installable PICO OS 6 APK (`v1.0.0`, 47 MB)**: https://github.com/yuli3/spatial-command-deck/releases/tag/v1.0.0
+- **Devpost Submission**: https://devpost.com/software/spatial-command-deck-1-person-multi-ai-studio-os
 
 ## Target Tracks (Build with AI — PICO Space Program 2027)
 - **Primary Track**: Unity Track (`Unity 6` + `com.bytedance.pico.spatialadapter` + `com.bytedance.pico.xr`)
