@@ -9,12 +9,13 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import pathlib
 import subprocess
 
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT_PATH = PROJECT_ROOT / "Assets" / "StreamingAssets" / "studio-snapshot.json"
-BRAIN_DIR = pathlib.Path("/Users/seuncho/coding/company-brain")
+BRAIN_DIR = pathlib.Path(os.environ.get("OIYO_BRAIN_DIR", str(pathlib.Path.home() / "coding" / "company-brain")))
 LIVE_WORK = BRAIN_DIR / ".cache" / "ops-dashboard" / "live" / "work.json"
 
 

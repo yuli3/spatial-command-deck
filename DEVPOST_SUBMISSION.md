@@ -4,7 +4,7 @@
 **Spatial Command Deck — 1-Person Multi-AI Studio OS**
 
 ## Tagline (<= 120 chars)
-A 3-panel PICO OS 6 spatial command center for solo founders supervising 7 AI agents, 3D workflow loops, and 5 hard approval gates.
+A 3-panel PICO OS 6 spatial cockpit for solo founders supervising 7 AI agents, 3D loops & 5 approval gates.
 
 ## Target Tracks
 - **Primary Track**: Unity Track (`Unity 6` + `PICO SpatialAdapter` + `PICO XR SDK`)

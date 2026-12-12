@@ -28,7 +28,7 @@ python3 tools/export_studio_snapshot.py
   -executeMethod Oiyo.SpatialCommandDeck.Editor.CommandDeckSceneSetup.BuildAndroidApk
 
 # 3. Launch PICO Emulator 6.3.1, install APK, and capture spatial verification shot
-/Users/seuncho/Library/PICO/sdk/6.3/emulator/start-emulator.sh -partition-size 2048
+$HOME/Library/PICO/sdk/6.3/emulator/start-emulator.sh -partition-size 2048
 adb install -r Builds/SpatialCommandDeck.apk
 adb shell monkey -p net.oiyo.spatialcommanddeck -c android.intent.category.LAUNCHER 1
 pico-cli capture screenshot --spatial --size 1920x1080 --out spatial-verify.png
